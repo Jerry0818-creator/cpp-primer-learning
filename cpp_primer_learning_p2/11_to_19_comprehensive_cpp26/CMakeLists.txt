@@ -1,0 +1,9 @@
+cmake_minimum_required(VERSION 3.28)
+project(ch11_to_19_comprehensive LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 26)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS ON)
+
+add_executable(11_to_19_comprehensive_cpp26 11_to_19_comprehensive_cpp26.cpp)
+target_compile_features(11_to_19_comprehensive_cpp26 PRIVATE cxx_std_26)
